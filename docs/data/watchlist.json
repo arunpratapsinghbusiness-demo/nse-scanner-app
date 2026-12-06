@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-11-29T03:25:09.605861",
-  "cv_accuracy": 0.673,
+  "generated_at": "2026-12-06T03:39:01.594466",
+  "cv_accuracy": 0.682,
   "filtered_watchlist": [
     "BAJAJFINSV.NS",
     "TCS.NS",
-    "HCLTECH.NS",
     "TECHM.NS",
     "BRITANNIA.NS",
     "MARUTI.NS",
     "M&M.NS",
+    "EICHERMOT.NS",
     "BAJAJ-AUTO.NS",
     "HEROMOTOCO.NS",
     "ULTRACEMCO.NS",
     "SHREECEM.NS",
+    "GRASIM.NS",
     "LT.NS",
     "SUNPHARMA.NS",
     "DIVISLAB.NS",
@@ -20,6 +21,7 @@
     "APOLLOHOSP.NS",
     "TITAN.NS",
     "TRENT.NS",
+    "BHARTIARTL.NS",
     "PAGEIND.NS",
     "HAVELLS.NS",
     "SIEMENS.NS",
@@ -32,68 +34,76 @@
   ],
   "top_picks": [
     {
-      "ticker": "TECHM.NS",
-      "ml_trades": 20,
+      "ticker": "APOLLOHOSP.NS",
+      "ml_trades": 16,
       "win_rate": 100.0,
-      "net_exp_per_trade": 24.82,
-      "avg_risk_pts": 22.55,
-      "avg_entry_price": 1679.48
+      "net_exp_per_trade": 137.67,
+      "avg_risk_pts": 97.78,
+      "avg_entry_price": 8748.19
+    },
+    {
+      "ticker": "HAVELLS.NS",
+      "ml_trades": 16,
+      "win_rate": 100.0,
+      "net_exp_per_trade": 9.15,
+      "avg_risk_pts": 12.1,
+      "avg_entry_price": 1093.7
+    },
+    {
+      "ticker": "TECHM.NS",
+      "ml_trades": 25,
+      "win_rate": 100.0,
+      "net_exp_per_trade": 8.42,
+      "avg_risk_pts": 11.61,
+      "avg_entry_price": 835.89
+    },
+    {
+      "ticker": "MPHASIS.NS",
+      "ml_trades": 18,
+      "win_rate": 94.4,
+      "net_exp_per_trade": 44.46,
+      "avg_risk_pts": 37.22,
+      "avg_entry_price": 2444.92
     },
     {
       "ticker": "PERSISTENT.NS",
+      "ml_trades": 17,
+      "win_rate": 94.1,
+      "net_exp_per_trade": 111.01,
+      "avg_risk_pts": 88.0,
+      "avg_entry_price": 5733.82
+    },
+    {
+      "ticker": "SBILIFE.NS",
+      "ml_trades": 19,
+      "win_rate": 89.5,
+      "net_exp_per_trade": 13.06,
+      "avg_risk_pts": 16.48,
+      "avg_entry_price": 1738.23
+    },
+    {
+      "ticker": "CIPLA.NS",
       "ml_trades": 18,
-      "win_rate": 94.4,
-      "net_exp_per_trade": 109.6,
-      "avg_risk_pts": 83.97,
-      "avg_entry_price": 5719.0
+      "win_rate": 88.9,
+      "net_exp_per_trade": 5.76,
+      "avg_risk_pts": 11.61,
+      "avg_entry_price": 1372.75
+    },
+    {
+      "ticker": "BAJAJFINSV.NS",
+      "ml_trades": 17,
+      "win_rate": 88.2,
+      "net_exp_per_trade": 14.2,
+      "avg_risk_pts": 17.92,
+      "avg_entry_price": 1793.9
     },
     {
       "ticker": "SIEMENS.NS",
       "ml_trades": 16,
-      "win_rate": 93.8,
-      "net_exp_per_trade": 57.69,
-      "avg_risk_pts": 48.23,
-      "avg_entry_price": 3636.03
-    },
-    {
-      "ticker": "HCLTECH.NS",
-      "ml_trades": 17,
-      "win_rate": 88.2,
-      "net_exp_per_trade": 15.21,
-      "avg_risk_pts": 18.65,
-      "avg_entry_price": 1314.83
-    },
-    {
-      "ticker": "SHREECEM.NS",
-      "ml_trades": 15,
-      "win_rate": 86.7,
-      "net_exp_per_trade": 222.33,
-      "avg_risk_pts": 186.0,
-      "avg_entry_price": 23708.0
-    },
-    {
-      "ticker": "BAJAJFINSV.NS",
-      "ml_trades": 15,
-      "win_rate": 86.7,
-      "net_exp_per_trade": 13.62,
-      "avg_risk_pts": 18.28,
-      "avg_entry_price": 1813.0
-    },
-    {
-      "ticker": "MPHASIS.NS",
-      "ml_trades": 22,
-      "win_rate": 86.4,
-      "net_exp_per_trade": 39.18,
-      "avg_risk_pts": 36.42,
-      "avg_entry_price": 2439.74
-    },
-    {
-      "ticker": "TCS.NS",
-      "ml_trades": 21,
-      "win_rate": 85.7,
-      "net_exp_per_trade": 21.79,
-      "avg_risk_pts": 27.33,
-      "avg_entry_price": 2297.41
+      "win_rate": 87.5,
+      "net_exp_per_trade": 54.82,
+      "avg_risk_pts": 48.19,
+      "avg_entry_price": 3621.5
     }
   ]
 }
